@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>City Transport Information System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        nav {
+            background-color: #cfe2f3;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            margin: 10px;
+            text-decoration: none;
+            color: #003366;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1 style="color:#ffffff;">🚍 City Transport Information System</h1>
+    <p>Reliable | Fast | Citizen Friendly</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="route-card.html">Routes</a>
+    <a href="schedule-table.html">Schedules</a>
+    <a href="service-category.html">Services</a>
+    <a href="feedback-form.html">Feedback</a>
+    <a href="transport-links.html">Links</a>
+</nav>
+
+<section class="content">
+    <h2>Portal Objective</h2>
+    <p>
+        Urban citizens often face difficulty accessing transport information.
+        This portal provides route details, stop sequences, schedules and services
+        in a single platform.
+    </p>
+    <img src="images/city-bus.png" class="main-image">
+</section>
+
+<p id="datetime" style="text-align:center;font-weight:bold;"></p>
+
+<div style="text-align:center;margin-top:20px;">
+    <button onclick="showRoutes()">Show Bus Routes</button>
+    <div id="routeDisplay" style="margin-top:10px;"></div>
+</div>
+<br>
+
+<div style="text-align:center;">
+    <h3>Ticket Fare Calculator</h3>
+    <input type="number" id="stopsInput" placeholder="Enter Number of Stops">
+    <button onclick="calculateFare()">Calculate Fare</button>
+    <p id="fareResult"></p>
+</div>
+<br>
+
+<div style="text-align:center;">
+    <button onclick="checkAvailability()">Check Bus Availability</button>
+    <p id="availabilityResult"></p>
+</div>
+<br>
+
+<script src="script.js"></script>
+
+<footer>
+    © 2026 City Transport Authority
+</footer>
+
+</body>
+</html>
+
+

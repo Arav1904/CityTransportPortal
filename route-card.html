@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Route Information Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sub-header red">
+    <h1>Route Information Card</h1>
+    <p>Highlighted Important Routes</p>
+</header>
+
+<nav class="light-nav">
+    <a href="index.html">Home</a>
+    <a href="route-map.html">Route Map</a>
+    <a href="schedule-table.html">Schedule</a>
+</nav>
+
+<div class="route-container">
+    <div class="route-card">
+        <h3><a href = "route-stops.html">Route 101</a></h3>
+        <p>Source: Central Station</p>
+        <p>Destination: City Mall</p>
+        <p>Total Stops: 12</p>
+        <p>Status: Active</p>
+    </div>
+    <div class="route-card highlight">
+        <h3><a href = "route-stops-2.html">Route 202</a></h3>
+        <p>Source: Airport</p>
+        <p>Destination: Downtown</p>
+        <p>Total Stops: 10</p>
+        <p>Status: Delayed</p>
+    </div>
+</div>
+
+<div class="delay-alert">
+    ⚠ Route 202 is currently delayed
+</div>
+<br><br>
+
+<div style="text-align:center;">
+    <button onclick="showRoute(101)">Show Route 101 Details</button>
+    <button onclick="showRoute(202)">Show Route 202 Details</button>
+    <p id="routeDetails"></p>
+</div>
+<br>
+
+<div style="text-align:center;">
+    <button onclick="showDelay()">Show Delay Notification</button>
+    <div id="delayBox"></div>
+</div>
+
+<script src="script.js"></script>
+<br><br>
+
+<footer>
+    © 2026 City Transport Authority
+</footer>
+
+</body>
+</html>

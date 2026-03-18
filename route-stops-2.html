@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Route Stops</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class = "darkblue">
+    <h1>Route 202 Stops</h1>
+    <p>Complete Stop Sequence with Landmarks</p>
+</header>
+
+<nav class = "light-nav">
+    <a href="index.html">Home</a>
+    <a href="route-card.html">Routes</a>
+    <a href="schedule-table.html">Schedule</a>
+    <a href="route-map.html">Route Map</a>
+</nav>
+
+<div class="route-container">
+    <table>
+        <tr>
+            <th>Stop</th>
+            <th>Landmark</th>
+        </tr>
+        <tr>
+            <td>Airport</td>
+            <td>Travel</td>
+        </tr>
+        <tr>
+            <td>Central Library</td>
+            <td>Education</td>
+        </tr>
+        <tr>
+            <td>Downtown</td>
+            <td>End of city</td>
+        </tr>
+    </table>
+</div>
+<br>
+
+<div style="text-align:center;">
+    <button onclick="displayStops()">Display All Bus Stops</button>
+    <div id="stopList"></div>
+</div>
+<br>
+
+<div style="text-align:center;">
+    <input type="text" id="searchInput" placeholder="Enter Stop Name">
+    <button onclick="searchStop()">Search Stop</button>
+    <p id="searchResult"></p>
+</div>
+<br>
+
+<script src="script.js"></script>
+
+<div class="center-container-flex">
+    <img src="images/bus-stop.png" alt="Bus Stop Image">
+</div>
+<br>
+
+<footer>
+    © 2026 City Transport Authority
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Transport Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="sub-header teal">
+    <h1>Daily Transport Schedule</h1>
+    <p>Route-wise Timings</p>
+</header>
+
+<nav class="light-nav">
+    <a href="index.html">Home</a>
+    <a href="route-card.html">Routes</a>
+</nav>
+
+<!-- ================= STATIC TABLES (Initially Visible) ================= -->
+
+<!--<section class="content">
+    <h4>Route 101 Schedule</h4>
+</section>-->
+<br>
+
+<table class="schedule" id="staticSchedule1">
+    <tr>
+        <th>Route</th>
+        <th>Stop</th>
+        <th>Arrival</th>
+        <th>Departure</th>
+    </tr>
+    <tr>
+        <td>101</td>
+        <td>Central Station</td>
+        <td>09:00</td>
+        <td>09:05</td>
+    </tr>
+    <tr>
+        <td>101</td>
+        <td>City Mall</td>
+        <td>09:45</td>
+        <td>09:50</td>
+    </tr>
+</table>
+<br><br>
+
+<!--<section class="content">
+    <h4>Route 202 Schedule</h4>
+</section>-->
+
+<table class="schedule" id="staticSchedule2">
+    <tr>
+        <th>Route</th>
+        <th>Stop</th>
+        <th>Arrival</th>
+        <th>Departure</th>
+    </tr>
+    <tr>
+        <td>202</td>
+        <td>Airport</td>
+        <td>10:00</td>
+        <td>10:05</td>
+    </tr>
+    <tr>
+        <td>202</td>
+        <td>Downtown</td>
+        <td>10:45</td>
+        <td>10:50</td>
+    </tr>
+</table>
+
+<br>
+
+<!-- BUTTON TO GENERATE DYNAMIC TABLE -->
+
+<div style="text-align:center;margin:20px;">
+    <button onclick="generateSchedule()">Generate Dynamic Schedule</button>
+</div>
+
+<!-- Dynamic table will appear here -->
+<div id="dynamicSchedule"></div>
+<br>
+
+<footer>
+    © 2026 City Transport Authority
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
